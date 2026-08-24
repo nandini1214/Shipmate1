@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nandini Dewra - Resume</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h1>Nandini Dewra</h1>
+        <p>Software Engineer</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+
+        <img src="PassportSize_formal1.png"
+             alt="Nandini Dewra Profile Photo"
+             width="180"
+             height="180">
+
+        <h2>Hello, I'm Nandini 👋</h2>
+
+        <p>
+            I am a Software Engineer interested in Web Development,
+            Backend Development and Artificial Intelligence.
+        </p>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a Computer Science graduate and Software Engineer.
+            I enjoy learning new technologies and building useful
+            software applications.
+        </p>
+
+        <p>
+            My current areas of interest are
+            <strong>Backend Development</strong>,
+            <strong>Data Structures and Algorithms</strong>
+            and <strong>AI Integration</strong>.
+        </p>
+
+        <a href="#home">Back to Home</a>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Field</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>B.Tech</td>
+                    <td>Computer Science</td>
+                    <td>2024</td>
+                </tr>
+
+                <tr>
+                    <td>PG-DAC</td>
+                    <td>Advanced Computing</td>
+                    <td>2026</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <a href="#home">Back to Home</a>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React.js</li>
+            <li>Python</li>
+            <li>Django</li>
+            <li>FastAPI</li>
+            <li>SQL</li>
+        </ul>
+
+        <a href="#home">Back to Home</a>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <article>
+
+            <h3>TMC Insights</h3>
+
+            <p>
+                A web application developed using React and Python
+                for managing and displaying useful information.
+            </p>
+
+        </article>
+
+        <article>
+
+            <h3>DOC247</h3>
+
+            <p>
+                A platform designed to provide online services
+                using modern web technologies.
+            </p>
+
+        </article>
+
+        <a href="#home">Back to Home</a>
+
+    </section>
+
+
+    <!-- Social Links -->
+    <section>
+
+        <h2>Find Me Online</h2>
+
+        <p>
+            <a href="https://www.linkedin.com/in/nandini-dewra-10402023a/" target="_blank">
+                LinkedIn
+            </a>        
+        </p>
+
+        <p>
+            <a href="https://github.com/nandini1214" target="_blank">
+                GitHub
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- Contact Form -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <label for="name">Full Name:</label>
+            <input type="text"
+                   id="name"
+                   name="name"
+                   placeholder="Enter your name"
+                   required>
+
+
+            <label for="email">Email:</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+
+
+            <label for="password">Password:</label>
+            <input type="password"
+                   id="password"
+                   name="password"
+                   placeholder="Enter password">
+
+
+            <label>Gender:</label>
+
+            <div class="radio-group">
+
+                <input type="radio"
+                       id="female"
+                       name="gender"
+                       value="female">
+
+                <label for="female">Female</label>
+
+                <input type="radio"
+                       id="male"
+                       name="gender"
+                       value="male">
+
+                <label for="male">Male</label>
+
+            </div>
+
+
+            <label>Interests:</label>
+
+            <div class="checkbox-group">
+
+                <input type="checkbox"
+                       id="coding"
+                       name="interest"
+                       value="coding">
+
+                <label for="coding">Coding</label>
+
+                <input type="checkbox"
+                       id="ai"
+                       name="interest"
+                       value="ai">
+
+                <label for="ai">AI</label>
+
+            </div>
+
+
+            <label for="course">Choose Course:</label>
+
+            <select id="course" name="course">
+
+                <option value="">Select Course</option>
+                <option value="pgdac">PG-DAC</option>
+                <option value="pgdbda">PG-DBDA</option>
+                <option value="pgda">PG-DITISS</option>
+
+            </select>
+
+
+            <label for="message">Message:</label>
+
+            <textarea id="message"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message">
+            </textarea>
+
+
+            <label for="resume">Upload Resume:</label>
+
+            <input type="file"
+                   id="resume"
+                   name="resume">
+
+
+            <div class="buttons">
+
+                <button type="submit">
+                    Submit
+                </button>
+
+                <button type="reset">
+                    Reset
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Nandini Dewra | Resume Website
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+
+    </footer>
+
+</body>
+
+</html>
